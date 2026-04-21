@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-primary: #DC2626;
+  --color-primary-hover: #B91C1C;
+
+  --color-secondary: #D97706;
+  --color-secondary-hover: #B45309;
+
+  --color-accent: #C0C4CC;
+  --color-accent-hover: #A8ADB7;
+
+  --color-background: #0F172A;
+  --color-foreground: #F8FAFC;
+
+  --color-muted: #1E293B;
+  --color-muted-foreground: #94A3B8;
+
+  --color-card: #0B1220;
+  --color-card-foreground: #E5E7EB;
+
+  --color-dark: #020617;
+  --color-brand: #0F172A;
+  --color-brand-mid: #1E293B;
+
+  --color-highlight: #F1F5F9;
+  --color-highlight-foreground: #020617;
+}
+
+
+.btn {
+  @apply px-4 py-2 rounded-xl text-sm font-medium transition;
+}
+
+.btn-primary {
+  @apply bg-primary text-foreground shadow-inner shadow-primary-hover border-2 border-primary-hover hover:bg-primary-hover;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white hover:bg-secondary-hover;
+}
